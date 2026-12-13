@@ -1,12 +1,6 @@
-<div align="center">
-
 # Signup Conversion Model
 
-**An honest test of funnel prediction under leakage and time shift.**
-
-</div>
-
-This project predicts which online shopping sessions will not convert, then tests whether that score is useful for deciding who to contact. It uses the UCI Online Shoppers dataset (12,330 sessions).
+An experiment in predicting whether a visitor will sign up. The repository shows how removing leaked information and testing on later data changes a model’s apparent performance.
 
 ## What changed the score
 
